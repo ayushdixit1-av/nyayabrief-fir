@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #fcfaf4;
+    color: #210c02;
+    overflow-x: hidden;
+  }
+}
+
+.font-mono-dm {
+  font-family: 'DM Mono', monospace;
+}
+
+@keyframes floatY {
+  0%, 100% { transform: translateY(0px) rotate(-3deg); }
+  50% { transform: translateY(-8px) rotate(2deg); }
+}
+
+@keyframes springUp {
+  0% { opacity: 0; transform: translateY(28px) scale(0.97); }
+  70% { opacity: 1; transform: translateY(-4px) scale(1.005); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes popIn {
+  0% { opacity: 0; transform: scale(0.86) translateY(16px); }
+  65% { opacity: 1; transform: scale(1.03) translateY(-2px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes pulseRing {
+  0% { box-shadow: 0 0 0 0 rgba(196, 33, 33, 0.55); }
+  70% { box-shadow: 0 0 0 16px rgba(196, 33, 33, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(196, 33, 33, 0); }
+}
+
+@keyframes underlineSweep {
+  0% { transform: scaleX(0); }
+  100% { transform: scaleX(1); }
+}
+
+.animate-float-1 {
+  animation: floatY 4.5s ease-in-out infinite;
+}
+.animate-float-2 {
+  animation: floatY 4.5s 1.2s ease-in-out infinite;
+}
+.animate-float-3 {
+  animation: floatY 4.5s 0.6s ease-in-out infinite;
+}
+
+.animate-spring-1 { animation: springUp 0.6s cubic-bezier(.22,1,.36,1) both; }
+.animate-spring-2 { animation: springUp 0.7s 0.08s cubic-bezier(.22,1,.36,1) both; }
+.animate-spring-3 { animation: springUp 0.7s 0.16s cubic-bezier(.22,1,.36,1) both; }
+.animate-spring-4 { animation: springUp 0.75s 0.24s cubic-bezier(.22,1,.36,1) both; }
+.animate-spring-5 { animation: springUp 0.75s 0.32s cubic-bezier(.22,1,.36,1) both; }
+.animate-pop-in { animation: popIn 0.85s 0.2s cubic-bezier(.22,1,.36,1) both; }
+.animate-pulse-ring { animation: pulseRing 2.2s infinite; }
+.animate-underline-sweep { animation: underlineSweep 0.7s 0.55s cubic-bezier(.22,1,.36,1) both; }
+
+.bg-grid-pattern {
+  background-color: #fcfaf4;
+  background-image:
+    linear-gradient(to right, rgba(33, 12, 2, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(33, 12, 2, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+}

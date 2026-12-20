@@ -1,0 +1,204 @@
+[
+  {
+    "fir_number": "0142/2025",
+    "state": "Uttar Pradesh",
+    "district": "Lucknow",
+    "police_station": "Gomti Nagar Police Station",
+    "date_filed": "2025-03-14",
+    "time_filed": "10:45 AM",
+    "incident_date_time": "2025-03-13, between 08:30 PM and 10:15 PM",
+    "incident_location": "Parking Lot, Wave Mall, Gomti Nagar, Lucknow",
+    "complainant_name": "Rohan Sharma",
+    "complainant_relation": "Vehicle Owner / Informant",
+    "accused_details": "Unknown person(s) captured on CCTV near Gate 2 wearing a dark hoodie",
+    "sections": [
+      {
+        "code": "BNS 2023",
+        "section": "303(2)",
+        "title": "Theft",
+        "plain_meaning": "Dishonestly taking someone else's movable property (here, a motorcycle) without their consent.",
+        "punishment": "Imprisonment up to 3 years, or fine, or both (up to 5 years for repeat offenders)."
+      }
+    ],
+    "summary": "The complainant parked his black Honda Activa (UP-32-KL-4821) at Wave Mall parking at 08:30 PM. Upon returning at 10:15 PM, the vehicle was missing. Parking attendant confirmed no exit slip was surrendered.",
+    "evidence_and_witnesses": [
+      "Parking entry slip #4491 timed at 08:32 PM",
+      "CCTV footage from Gate 2 requested by Investigating Officer",
+      "Statement of parking attendant Manoj Kumar recorded"
+    ],
+    "investigating_officer": "Sub-Inspector Arvind Verma",
+    "current_status": "Under Investigation — Vehicle details uploaded to Vahan & ZIPNET stolen-vehicle alert.",
+    "next_steps": [
+      "Obtain certified copy of the FIR for insurance claim.",
+      "Submit vehicle RC copy and insurance policy to the Investigating Officer.",
+      "Track investigation progress via UP Police Citizen Portal using FIR 0142/2025."
+    ]
+  },
+  {
+    "fir_number": "0315/2025",
+    "state": "Maharashtra",
+    "district": "Pune",
+    "police_station": "Shivajinagar Cyber Police Station",
+    "date_filed": "2025-04-02",
+    "time_filed": "03:20 PM",
+    "incident_date_time": "2025-04-01, 01:10 PM",
+    "incident_location": "Online / UPI & WhatsApp Call (Complainant residence: Deccan Gymkhana, Pune)",
+    "complainant_name": "Priya Deshmukh",
+    "complainant_relation": "Victim / Account Holder",
+    "accused_details": "Unknown caller impersonating a bank KYC officer (+91-98XXXXXX12) and beneficiary UPI IDs",
+    "sections": [
+      {
+        "code": "BNS 2023",
+        "section": "318(4)",
+        "title": "Cheating and Dishonestly Inducing Delivery of Property",
+        "plain_meaning": "Deceiving a person through false representation (fake KYC update) to make them transfer money.",
+        "punishment": "Imprisonment up to 7 years and fine."
+      },
+      {
+        "code": "IT Act 2000",
+        "section": "66D",
+        "title": "Cheating by Personation Using Computer Resource",
+        "plain_meaning": "Using a phone, app, or digital network to pretend to be someone else (bank official) to cheat a victim.",
+        "punishment": "Imprisonment up to 3 years and fine up to Rs. 1,00,000."
+      }
+    ],
+    "summary": "The complainant received a call claiming her bank account would be frozen unless KYC was updated via a link. After entering an OTP, Rs. 85,000 was debited in three UPI transactions. Reported immediately on 1930 Cyber Helpline.",
+    "evidence_and_witnesses": [
+      "1930 National Cyber Crime Reporting acknowledgement #MH2025040199",
+      "Bank statement showing 3 unauthorized UPI debits totaling Rs. 85,000",
+      "Call detail records (CDR) and phishing URL preserved"
+    ],
+    "investigating_officer": "Inspector Sneha Kulkarni",
+    "current_status": "Bank Lien Marked — Rs. 52,000 frozen in intermediary mule account; tracing remaining Rs. 33,000.",
+    "next_steps": [
+      "Keep bank dispute reference and 1930 acknowledgement safe.",
+      "Cooperate with Cyber Cell for court release order (Superdari) of frozen funds.",
+      "Block compromised cards/UPI PINs immediately."
+    ]
+  },
+  {
+    "fir_number": "0089/2024",
+    "state": "Delhi",
+    "district": "South Delhi",
+    "police_station": "Hauz Khas Police Station",
+    "date_filed": "2024-11-19",
+    "time_filed": "09:15 PM",
+    "incident_date_time": "2024-11-19, 07:40 PM",
+    "incident_location": "Outer Ring Road, near IIT Delhi Flyover",
+    "complainant_name": "Vikramjeet Singh",
+    "complainant_relation": "Injured Pedestrian / Informant",
+    "accused_details": "Driver of white sedan (DL-09-CA-XXXX) who fled towards Munirka",
+    "sections": [
+      {
+        "code": "BNS 2023",
+        "section": "281",
+        "title": "Rash Driving on a Public Way",
+        "plain_meaning": "Driving a vehicle recklessly or negligently in a way that endangers human life or safety.",
+        "punishment": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both."
+      },
+      {
+        "code": "BNS 2023",
+        "section": "125(a)",
+        "title": "Act Endangering Life or Personal Safety of Others (Causing Hurt)",
+        "plain_meaning": "Acting so rashly or negligently that it causes physical injury (hurt) to another person.",
+        "punishment": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both."
+      }
+    ],
+    "summary": "While crossing at the pedestrian signal near IIT Delhi Flyover, a speeding white sedan jumped the red light, struck the complainant causing a fractured wrist, and fled without stopping.",
+    "evidence_and_witnesses": [
+      "MLC (Medico-Legal Case) report from AIIMS Trauma Centre",
+      "Traffic camera footage from IIT Flyover junction",
+      "Eyewitness statement of auto-rickshaw driver Ramesh Yadav"
+    ],
+    "investigating_officer": "ASI Rajesh Tomar",
+    "current_status": "Chargesheet Preparation — Vehicle identified via ANPR camera; notice issued to registered owner.",
+    "next_steps": [
+      "Collect MLC & medical bills for MACT (Motor Accident Claims Tribunal) compensation.",
+      "Appear before Magistrate when summoned for victim statement.",
+      "Verify chargesheet filing status with Hauz Khas PS."
+    ]
+  },
+  {
+    "fir_number": "0501/2025",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "police_station": "Indiranagar Police Station",
+    "date_filed": "2025-05-10",
+    "time_filed": "11:30 AM",
+    "incident_date_time": "2025-05-09, 10:00 PM",
+    "incident_location": "12th Main Road, HAL 2nd Stage, Indiranagar, Bengaluru",
+    "complainant_name": "Ananya Rao",
+    "complainant_relation": "Resident / Informant",
+    "accused_details": "Named neighbour Suresh Nair and two unknown associates",
+    "sections": [
+      {
+        "code": "BNS 2023",
+        "section": "329(4)",
+        "title": "House-Trespass",
+        "plain_meaning": "Entering someone's home unlawfully with intent to intimidate, insult, or commit an offence.",
+        "punishment": "Imprisonment up to 1 year, or fine up to Rs. 5,000, or both."
+      },
+      {
+        "code": "BNS 2023",
+        "section": "115(2)",
+        "title": "Voluntarily Causing Hurt",
+        "plain_meaning": "Intentionally causing bodily pain, disease, or infirmity to another person.",
+        "punishment": "Imprisonment up to 1 year, or fine up to Rs. 10,000, or both."
+      },
+      {
+        "code": "BNS 2023",
+        "section": "351(2)",
+        "title": "Criminal Intimidation",
+        "plain_meaning": "Threatening someone with injury to their person, reputation, or property to cause alarm.",
+        "punishment": "Imprisonment up to 2 years, or fine, or both."
+      }
+    ],
+    "summary": "Following a parking dispute, the accused forcefully entered the complainant's residential compound at night, shoved the complainant causing minor bruises, and threatened further harm.",
+    "evidence_and_witnesses": [
+      "Apartment gate CCTV video showing forced entry at 10:02 PM",
+      "Outpatient wound certificate from Bowring Hospital",
+      "Statements of two apartment security guards"
+    ],
+    "investigating_officer": "Sub-Inspector Kavitha Reddy",
+    "current_status": "Notice Issued (BNSS 35(3)) — Accused directed to appear for questioning.",
+    "next_steps": [
+      "Preserve original CCTV clips on a pen drive and hand over with Section 63 BSA certificate.",
+      "Report immediately to 112 if any further intimidation occurs.",
+      "Attend court dates once the final report is submitted."
+    ]
+  },
+  {
+    "fir_number": "0142/2025",
+    "state": "Rajasthan",
+    "district": "Jaipur East",
+    "police_station": "Malviya Nagar Police Station",
+    "date_filed": "2025-02-21",
+    "time_filed": "06:10 PM",
+    "incident_date_time": "2025-02-21, 04:00 PM",
+    "incident_location": "Gaurav Tower Market, Malviya Nagar, Jaipur",
+    "complainant_name": "Meera Rathore",
+    "complainant_relation": "Victim / Informant",
+    "accused_details": "Two unidentified motorcycle-borne snatchers on a black Pulsar",
+    "sections": [
+      {
+        "code": "BNS 2023",
+        "section": "304(2)",
+        "title": "Snatching",
+        "plain_meaning": "Sudden, quick, or forcible seizing of movable property (here, a mobile phone) from a person's possession.",
+        "punishment": "Imprisonment up to 3 years and fine."
+      }
+    ],
+    "summary": "While walking outside Gaurav Tower Market, two unknown persons on a black motorcycle snatched the complainant's smartphone and sped towards JLN Marg.",
+    "evidence_and_witnesses": [
+      "IMEI number submitted to CEIR portal for blocking and tracking",
+      "Smart-city junction CCTV footage requested by Investigating Officer",
+      "Statement of shopkeeper Devendra Singh recorded"
+    ],
+    "investigating_officer": "Sub-Inspector Mahendra Choudhary",
+    "current_status": "Under Investigation — CEIR IMEI tracking active; CCTV footage under review.",
+    "next_steps": [
+      "Obtain FIR copy from Rajasthan Police Citizen Portal for SIM replacement.",
+      "Keep CEIR request ID handy if device signal is traced."
+    ]
+  }
+]
